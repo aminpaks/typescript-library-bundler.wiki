@@ -3,4 +3,4 @@ Welcome to **typescript-library-bundler** wiki!
 * [[Angular components' styles]]
 
 Known issues:
-* [[Error: module cannot be found!]]
+* [[Module cannot be found!]]
